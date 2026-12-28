@@ -26,6 +26,11 @@ button, input, select, textarea { font: inherit; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 52px; padding: 0 23px; border: 0; border-radius: 5px; background: var(--green); color: white; font-size: 14px; font-weight: 700; transition: background .2s ease, transform .2s ease; cursor: pointer; }
 .button:hover { background: var(--green-dark); transform: translateY(-2px); }
 .button-small { min-height: 42px; padding-inline: 17px; font-size: 13px; }
+.hero-cta { min-height: 60px; gap: 20px; padding: 7px 9px 7px 24px; border-radius: 999px; background: linear-gradient(135deg, var(--green), var(--green-dark)); box-shadow: 0 10px 24px #355b4c30; font-size: 15px; }
+.hero-cta:hover { background: linear-gradient(135deg, var(--green-dark), #263f35); box-shadow: 0 14px 28px #355b4c38; }
+.hero-cta:focus-visible { outline: 3px solid #e9ae88; outline-offset: 4px; }
+.hero-cta-arrow { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 50%; background: #ffffff24; font-size: 20px; transition: transform .2s ease; }
+.hero-cta:hover .hero-cta-arrow { transform: translateY(3px); }
 .hero { min-height: 600px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: clamp(30px, 5vw, 65px); padding: 37px 0 76px; }
 .hero-copy { max-width: 555px; min-width: 0; }
 .eyebrow { margin: 0 0 17px; color: #738178; font-size: 11px; font-weight: 700; letter-spacing: .15em; line-height: 1.5; text-transform: uppercase; }
