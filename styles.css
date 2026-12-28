@@ -170,6 +170,9 @@ h1 em { color: #b87857; font-weight: 400; }
 .terms-card p:last-child { margin-bottom: 0; }
 .terms-card strong { color: #40574a; }
 .terms-closing { margin: 30px 10px 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.terms-actions { margin: 30px 10px 0; text-align: center; }
+.terms-print { border: 0; }
+.terms-print-note { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
 @media (max-width: 850px) {
   .page-wrap, .site-header { width: min(calc(100% - 44px), 680px); }
   .site-header { min-height: 78px; }
@@ -251,4 +254,18 @@ h1 em { color: #b87857; font-weight: 400; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+@media print {
+  @page { margin: 18mm; }
+  body { background: #fff; color: #222; font-size: 11pt; }
+  .site-header, .site-footer, .terms-actions { display: none !important; }
+  .terms-hero, .terms-section { padding: 0; background: #fff; }
+  .terms-hero { margin-bottom: 16pt; }
+  .terms-hero h1 { font-size: 26pt; }
+  .terms-hero > p:not(.eyebrow) { color: #444; font-size: 11pt; }
+  .terms-list { width: 100%; max-width: none; }
+  .terms-card { margin-bottom: 9pt; padding: 12pt; border: 1px solid #ccc; border-radius: 0; background: #fff; box-shadow: none; break-inside: avoid-page; }
+  .terms-card h2 { color: #222; font-size: 15pt; break-after: avoid-page; }
+  .terms-card p, .terms-closing { color: #333; font-size: 10pt; line-height: 1.5; }
+  .terms-closing { margin: 14pt 0 0; }
 }
