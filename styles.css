@@ -31,6 +31,11 @@ button, input, select, textarea { font: inherit; }
 .hero-cta:focus-visible { outline: 3px solid #e9ae88; outline-offset: 4px; }
 .hero-cta-arrow { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 50%; background: #ffffff24; font-size: 20px; transition: transform .2s ease; }
 .hero-cta:hover .hero-cta-arrow { transform: translateY(3px); }
+.coral-cta { min-height: 60px; gap: 20px; padding: 7px 9px 7px 24px; border: 1px solid #e6c3a9; border-radius: 999px; background: linear-gradient(135deg, #f3dfce, #e9c4a4); box-shadow: 0 10px 24px #a7664d25; color: var(--green-dark); font-size: 15px; }
+.coral-cta:hover { border-color: #dfab8b; background: linear-gradient(135deg, #e9c4a4, #e99571); box-shadow: 0 14px 28px #a7664d30; color: var(--green-dark); }
+.coral-cta:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+.coral-cta .hero-cta-arrow { background: var(--green); color: white; }
+.coral-cta:hover .hero-cta-arrow { transform: translateY(3px); }
 .hero { min-height: 600px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: clamp(30px, 5vw, 65px); padding: 37px 0 76px; }
 .hero-copy { max-width: 555px; min-width: 0; }
 .eyebrow { margin: 0 0 17px; color: #738178; font-size: 11px; font-weight: 700; letter-spacing: .15em; line-height: 1.5; text-transform: uppercase; }
@@ -42,7 +47,7 @@ h1 em { color: #b87857; font-weight: 400; }
 .hero-tagline { margin-bottom: 18px; color: var(--green-dark); font-family: var(--serif); font-size: clamp(30px, 3.3vw, 40px); letter-spacing: -.025em; line-height: 1.15; }
 .hero-tagline em { color: #b87857; font-weight: 400; }
 .hero-intro { max-width: 510px; margin-bottom: 25px; color: var(--muted); font-size: 15px; line-height: 1.8; }
-.hero-actions { display: flex; align-items: center; gap: 25px; }
+.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; }
 .text-link { display: inline-flex; align-items: center; gap: 11px; color: var(--green-dark); font-size: 13px; font-weight: 700; }
 .text-link span { font-size: 17px; transition: transform .2s ease; }
 .text-link:hover span { transform: translateX(4px); }
