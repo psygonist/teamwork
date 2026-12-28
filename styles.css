@@ -71,6 +71,7 @@ h1 em { color: #b87857; font-weight: 400; }
 .about-grid { display: grid; grid-template-columns: .9fr 1fr; align-items: center; gap: 100px; }
 .about-art { position: relative; display: grid; min-height: 345px; place-items: center; }
 .about-art-circle { width: 272px; height: 272px; padding: 9px; border-radius: 50%; background: linear-gradient(135deg, #e99571, #f3dfce 42%, #a8b99a 72%, #355b4c); box-shadow: 0 15px 38px #354a3c20; transform: rotate(-6deg); }
+.about-art-circle picture { display: block; width: 100%; height: 100%; }
 .about-art-photo { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center; }
 .about-art-flower { position: absolute; top: 21px; right: 34px; color: #72836e; font-size: 57px; }
 .about-art-spark { position: absolute; bottom: 34px; left: 40px; color: #c78160; font-size: 38px; }
