@@ -31,10 +31,10 @@ button, input, select, textarea { font: inherit; }
 .hero-cta:focus-visible { outline: 3px solid #e9ae88; outline-offset: 4px; }
 .hero-cta-arrow { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 50%; background: #ffffff24; font-size: 20px; transition: transform .2s ease; }
 .hero-cta:hover .hero-cta-arrow { transform: translateY(3px); }
-.coral-cta { min-height: 60px; gap: 20px; padding: 7px 9px 7px 24px; border: 1px solid #e6c3a9; border-radius: 999px; background: linear-gradient(135deg, #f3dfce, #e9c4a4); box-shadow: 0 10px 24px #a7664d25; color: var(--green-dark); font-size: 15px; }
-.coral-cta:hover { border-color: #dfab8b; background: linear-gradient(135deg, #e9c4a4, #e99571); box-shadow: 0 14px 28px #a7664d30; color: var(--green-dark); }
+.coral-cta { min-height: 60px; gap: 20px; padding: 7px 9px 7px 24px; border: 1px solid #b87857; border-radius: 999px; background: linear-gradient(135deg, #b87857, #a7664d); box-shadow: 0 10px 24px #a7664d35; color: white; font-size: 15px; }
+.coral-cta:hover { border-color: #8e5842; background: linear-gradient(135deg, #a7664d, #8e5842); box-shadow: 0 14px 28px #a7664d40; color: white; }
 .coral-cta:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
-.coral-cta .hero-cta-arrow { background: var(--green); color: white; }
+.coral-cta .hero-cta-arrow { background: #ffffff24; color: white; }
 .coral-cta:hover .hero-cta-arrow { transform: translateY(3px); }
 .hero { min-height: 600px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: clamp(30px, 5vw, 65px); padding: 37px 0 76px; }
 .hero-copy { max-width: 555px; min-width: 0; }
