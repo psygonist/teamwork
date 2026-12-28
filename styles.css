@@ -170,9 +170,7 @@ h1 em { color: #b87857; font-weight: 400; }
 .terms-card p:last-child { margin-bottom: 0; }
 .terms-card strong { color: #40574a; }
 .terms-closing { margin: 30px 10px 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
-.terms-actions { margin: 30px 10px 0; text-align: center; }
-.terms-print { border: 0; }
-.terms-print-note { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+.terms-actions { margin: 48px 10px 0; text-align: center; }
 @media (max-width: 850px) {
   .page-wrap, .site-header { width: min(calc(100% - 44px), 680px); }
   .site-header { min-height: 78px; }
