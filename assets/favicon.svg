@@ -2,7 +2,8 @@
   <rect x="2" y="2" width="60" height="60" rx="18" fill="#355b4c"/>
   <path d="M22 23c-3-5-7-9-10-6-4 4-1 13 7 16l3-10Zm20 0c3-5 7-9 10-6 4 4 1 13-7 16l-3-10Z" fill="#e99571"/>
   <path d="M32 14c-9 0-15 6-15 15v7c0 11 6 18 15 18s15-7 15-18v-7c0-9-6-15-15-15Z" fill="#fbf8f1"/>
-  <path d="M23 31v1m18-1v1" stroke="#263b35" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="24" cy="32" r="3.2" fill="#263b35"/>
+  <circle cx="40" cy="32" r="3.2" fill="#263b35"/>
   <path d="M26 38c0-4 12-4 12 0 0 4-3 6-6 6s-6-2-6-6Z" fill="#e9c4a4"/>
-  <path d="M30 37.5c0-2 4-2 4 0 0 1.5-1 2.5-2 2.5s-2-1-2-2.5Z" fill="#263b35"/>
+  <circle cx="32" cy="38" r="2.7" fill="#263b35"/>
 </svg>
