@@ -82,7 +82,6 @@ h1 em { color: #b87857; font-weight: 400; }
 .card-sage { background: #dde5d8; }
 .card-lilac { background: #e6e1e9; }
 .card-icon { display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid #697a6d66; border-radius: 50%; color: #4c6858; font-size: 22px; }
-.card-number { position: absolute; top: 29px; right: 27px; color: #69786d; font-size: 11px; letter-spacing: .08em; }
 .offer-card h3 { margin: 27px 0 8px; font-family: var(--serif); font-size: 22px; font-weight: 400; letter-spacing: -.02em; }
 .offer-card p { max-width: 275px; margin: 0; color: #5e6b62; font-size: 13px; line-height: 1.65; }
 .card-arrow { position: absolute; right: 25px; bottom: 24px; color: #43604e; font-size: 18px; }
