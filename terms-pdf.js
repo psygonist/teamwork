@@ -46,7 +46,7 @@ function createTermsPdf() {
     page = { commands: [] };
     pages.push(page);
     page.commands.push('q 0.208 0.357 0.298 RG 2 w 54 808 m 541 808 l S Q');
-    drawText(page, 'TEAMWORK · ZUID-HOLLAND', left, 789, 8, 'F2', [0.29, 0.38, 0.32]);
+    drawText(page, 'Teamwork Suus KvK nr. 80035531', left, 789, 8, 'F2', [0.29, 0.38, 0.32]);
     y = 758;
   }
 
