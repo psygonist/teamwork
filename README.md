@@ -18,3 +18,4 @@ Open `index.html` in je browser. De cursussen staan op `cursussen.html`.
 - Pas de introductietekst en contactgegevens in `index.html` aan wanneer die veranderen.
 - Het formulier opent het e-mailprogramma van de bezoeker; het verstuurt of bewaart zelf geen gegevens.
 - Pas de cursusbeschrijvingen en contactgegevens aan je eigen aanbod aan.
+- De downloadknop op `voorwaarden.html` maakt bij elke klik een PDF op basis van de actuele inhoud van die pagina.
